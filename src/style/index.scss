@@ -1,0 +1,176 @@
+@use "variables" as vars;
+@use "mixins" as mix;
+
+.about__section {
+  background-color: vars.$color-bg-light;
+  color: vars.$color-text-dark;
+  height: auto;
+
+  > div {
+    max-width: 942px;
+    padding-block: 135px 178px;
+    @include mix.respond-to("medium") {
+      padding-block: 48px 80px;
+    }
+  }
+
+  h2 {
+    margin-bottom: 60px;
+    @include mix.respond-to("medium") {
+      margin-bottom: 40px;
+    }
+  }
+
+  &-text {
+    display: flex;
+    gap: 48px;
+    margin-bottom: 50px;
+
+    @include mix.respond-to("medium") {
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    p {
+      flex: 1;
+    }
+  }
+
+  button {
+    background-color: vars.$accent;
+    color: vars.$color-text-light;
+    border-radius: 500px;
+  }
+}
+
+.first-image__section,
+.second-image__section {
+  width: 100%;
+  height: 625px;
+
+  @include mix.respond-to("large") {
+    height: 480px;
+  }
+
+  @include mix.respond-to("medium") {
+    height: 280px;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.offer__section {
+  background-color: vars.$color-bg-brown;
+  color: vars.$color-text-light;
+  padding-block: 90px 125px;
+
+  @include mix.respond-to("medium") {
+    padding-block: 64px;
+  }
+
+  > div {
+    display: flex;
+    gap: 74px;
+    justify-content: end;
+
+    @include mix.respond-to("large") {
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    &.container {
+      @include mix.respond-to("medium") {
+        gap: 24px;
+      }
+    }
+  }
+
+  ul {
+    margin-bottom: 64px;
+
+    @include mix.respond-to("medium") {
+      margin-bottom: 24px;
+    }
+
+    a {
+      color: vars.$color-bg-light;
+      opacity: .5;
+
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+
+  .button {
+    display: block;
+    width: fit-content;
+    background-color: vars.$color-bg-light;
+    color: vars.$color-text-dark;
+    border-radius: 500px;
+    padding: 18px 24px;
+  }
+}
+
+.carousel__section {
+  padding-block: 100px;
+  background-color: vars.$color-text-light;
+
+  @include mix.respond-to("large") {
+    padding-block: 120px;
+  }
+
+  @include mix.respond-to("medium") {
+    padding-block: 64px 80px;
+  }
+
+  button.button {
+    background-color: vars.$accent;
+    color: vars.$color-text-light;
+    border-radius: 500px;
+  }
+}
+
+.carousel__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial-carousel__wrapper {
+  @include mix.respond-to("large") {
+    max-width: 640px;
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+.subtitle {
+  margin-top: 32px;
+  margin-bottom: 56px;
+
+  @include mix.respond-to("medium") {
+    margin-bottom: 36px;
+  }
+}
+
+.bottom-text {
+  margin-top: 48px;
+  margin-bottom: 32px;
+
+  @include mix.respond-to("medium") {
+    margin-top: 32px;
+    margin-bottom: 48px;
+  }
+}
+
+.btn-wrap {
+  display: flex;
+  justify-content: center;
+}

@@ -1,0 +1,26 @@
+@use "variables" as vars;
+
+@mixin container {
+  max-width: vars.$container-max-width;
+  height: auto;
+  margin: 0 auto;
+  padding: 0 vars.$container-padding;
+
+  @media (max-width: 799px) {
+    padding-inline: vars.$container-padding-mobile;
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == "large" {
+    @media (max-width: 1279px) { @content; }
+  } @else if $breakpoint == "medium" {
+    @media (max-width: 799px) { @content; }
+  }
+}

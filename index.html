@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>web technologies project</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12.1.2/swiper-bundle.min.css">
+  <link rel="stylesheet" href="./src/style/global.scss">
+  <link rel="stylesheet" href="./src/style/index.scss">
+</head>
+
+<body>
+  <div class="page__wrapper">
+
+    <div class="hero__wrapper">
+      <div class="container">
+        <header>
+          <div class="header__nav">
+            <div class="logo">
+              <a href="/"><img src="/logo.svg" alt="logo"></a>
+            </div>
+
+            <nav class="link">
+              <ul>
+                <li><a href="/services.html">Services</a></li>
+                <li><a href="/consultation.html">Schedule a Consult</a></li>
+              </ul>
+            </nav>
+          </div>
+        </header>
+      </div>
+
+      <section class="header__section">
+        <img src="/header-section.jpg" alt="header background">
+
+        <div class="container">
+          <h1>Jones & Brown Legal</h1>
+          <div class="header__section-text">
+            <p class="text-heading--1">Deep expertise, decisive courtroom presence</p>
+            <p class="text-body--2">We've been serving the Los Angeles area with expert legal counsel since 1976.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <main>
+      <section class="about__section">
+        <div class="container">
+          <h2 class="text-heading--1">Welcome to Jones & Brown Legal</h2>
+          <div class="about__section-text">
+            <p class="text-body--2">
+              Jones & Brown Legal has been a pillar of the Los Angeles legal community, providing expert legal counsel
+              across a wide spectrum of practice areas. We are more than just attorneys, we are trusted advisors,
+              dedicated advocates, and strategic partners committed to achieving the best possible outcomes for our
+              clients
+            </p>
+            <p class="text-body--2">
+              We combine decades of experience with a deep understanding of the complexities of California law. Our
+              team
+              of seasoned trial attorneys boasts a proven track record of success in courtrooms throughout Los Angeles
+              and beyond. We pride ourselves on our comprehensive expertise, covering nearly every field of law,
+              ensuring that whatever your legal challenge, we have the knowledge and experience to guide you.
+            </p>
+          </div>
+          <button class="text-body--2" onclick="location.href='/consultation.html'">Schedule a Consult</button>
+        </div>
+      </section>
+
+      <section class="first-image__section">
+        <img src="/home-image-firsrt-section.jpg" alt="first-image__section">
+      </section>
+
+      <section class="offer__section">
+        <div class="container">
+          <h2 class="text-heading--1">What We Offer</h2>
+          <div class="offer__section-list">
+            <ul class="text-display--3">
+              <li>Business formation</li>
+              <li>Contract drafting</li>
+              <li>Mergers and Acquisitions</li>
+              <li>Property Protection</li>
+              <li>Employment Law</li>
+              <li>Corporate Governance</li>
+              <li>Shareholder Disputes</li>
+              <li><a href="/services.html">+More</a></li>
+            </ul>
+            <a href="/services.html" class="button">Services</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="carousel__section">
+        <div class="container carousel__container">
+          <h2 class="text-heading--1 text-center">Hear From Our Clients</h2>
+          <p class="text-body--2 text-center subtitle">We believe that our clients' experiences speak volumes<br>about
+            the quality of our legal services. Here's what some of<br>them have to say:</p>
+
+          <div class="testimonial-carousel__wrapper">
+            <div class="swiper">
+              <div class="swiper-wrapper text-heading--1">
+                <div class="swiper-slide">
+                  <div class="swiper-slide__content">
+                    <p class="quote">"Jones & Brown Legal handled my estate planning with such care and professionalism.
+                      They listened to my concerns and made the process clear and straightforward. I now have complete
+                      peace of mind knowing my family's future is secure."</p>
+                    <p class="author">— David L., Business Owner</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="swiper-slide__content">
+                    <p class="quote">"Their expertise and courtroom presence were truly impressive. They turned a
+                      stressful situation into a successful outcome."</p>
+                    <p class="author">— Sarah M., Small Business Owner</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="swiper-slide__content">
+                    <p class="quote">"I was very impressed with the responsiveness and knowledge of everyone at Jones &
+                      Brown Legal. I felt like they really cared about my case, and they fought hard to get me a great
+                      result."</p>
+                    <p class="author">— Thomas P., Individual Client</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="swiper-slide__content">
+                    <p class="quote">"Their attention to detail and proactive communication made the entire process
+                      smooth and stress-free. I felt completely supported every step of the way."</p>
+                    <p class="author">— Robert P., Real Estate Investor</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-controls">
+                <button class="custom-swiper-prev" type="button">
+                  <img src="/arrow-left.svg" alt="arrow-left">
+                </button>
+
+                <div class="swiper-pagination"></div>
+
+                <button class="custom-swiper-next" type="button">
+                  <img src="/arrow-right.svg" alt="arrow-right">
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-body--2 text-center bottom-text">Let us help you navigate your legal journey with
+            confidence<br>and peace of mind. Contact Jones & Brown Legal today.</p>
+          <div class="btn-wrap">
+            <button class="button" onclick="location.href='/consultation.html'">Schedule a Consult</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="second-image__section">
+        <img src="/home-image-second-section.jpg" alt="second-image__section">
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer__section">
+          <div class="footer__header">
+            <img src="/logo.svg" alt="logo">
+            <h2 class="text-heading--1">Jones & Brown Legal</h2>
+          </div>
+
+          <p class="text-body--2">Deep expertise, decisive courtroom presence</p>
+
+          <div class="footer__contact">
+            <ul class="footer__contact-list">
+              <li><a href="mailto:hello@figma.com">hello@figma.com</a></li>
+              <li><a href="tel:5551234567">(555) 123-4567</a></li>
+              <li><a href="https://www.instagram.com/figma">Instagram</a></li>
+            </ul>
+
+            <ul class="footer__contact-list">
+              <li>123 Candyland Lane</li>
+              <li>Suite 123</li>
+              <li>Los Angeles, CA 94117</li>
+            </ul>
+
+            <ul class="footer__contact-list">
+              <li><a href="https://www.facebook.com/figmadesign">Facebook</a></li>
+              <li><a href="http://linkedin.com/company/figma">LinkedIn</a></li>
+              <li><a href="https://bsky.app/profile/figma.com">Bluesky</a></li>
+            </ul>
+
+          </div>
+
+          <div class="text-body--3">
+            <p>Jones & Brown Legal</p>
+            <p>&copy; 2025 All Rights Reserved</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script type="module" src="/src/index.ts"></script>
+</body>
+
+</html>
